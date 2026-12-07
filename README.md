@@ -52,7 +52,7 @@ git clone <este-repo> && cd Snowfall
 swift run -c release
 ```
 
-Cada `push` a `main` compila automáticamente en GitHub Actions y deja el `.dmg` como artefacto. Al subir una etiqueta `v*` (por ejemplo `git tag v1.0.0 && git push --tags`) se publica además una *Release* con el `.dmg` adjunto.
+Cada `push` a `main` compila automáticamente en GitHub Actions y deja el `.dmg` como artefacto. Además, cada `push` publica (o actualiza) la *Release* `v1.0.0` con el `.dmg` adjunto; para una versión nueva, sube una etiqueta `v*` (p. ej. `v1.1.0`).
 
 ## Cómo está hecho
 
